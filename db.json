@@ -1,0 +1,223 @@
+{
+  "users": {},
+  "media": [
+    {
+      "id": 1781619247594,
+      "title": "image",
+      "description": "new one",
+      "price": 12,
+      "type": "image",
+      "src": "/uploads/1781619247003-323495751.PNG"
+    },
+    {
+      "id": 1782202641628,
+      "title": "tt",
+      "description": "trtet",
+      "price": 4,
+      "type": "image",
+      "src": "/uploads/1782202640734-120716734.PNG"
+    }
+  ],
+  "manualRequests": [
+    {
+      "id": 1782382409324,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-25T10:13:29.309Z"
+    },
+    {
+      "id": 1782382425021,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-25T10:13:44.690Z"
+    },
+    {
+      "id": 1782382472776,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-25T10:14:32.603Z"
+    },
+    {
+      "id": 1782462096852,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:21:36.832Z"
+    },
+    {
+      "id": 1782462102562,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:21:41.834Z"
+    },
+    {
+      "id": 1782462106481,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:21:45.874Z"
+    },
+    {
+      "id": 1782462113850,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:21:52.962Z"
+    },
+    {
+      "id": 1782462144746,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:22:23.866Z"
+    },
+    {
+      "id": 1782462147908,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:22:27.529Z"
+    },
+    {
+      "id": 1782462150016,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:22:29.217Z"
+    },
+    {
+      "id": 1782462771122,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:32:50.805Z"
+    },
+    {
+      "id": 1782462779469,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:32:59.216Z"
+    },
+    {
+      "id": 1782462870598,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:34:29.777Z"
+    },
+    {
+      "id": 1782463146506,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:39:05.599Z"
+    },
+    {
+      "id": 1782463483538,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:44:42.733Z"
+    },
+    {
+      "id": 1782463491850,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:44:51.012Z"
+    },
+    {
+      "id": 1782463549800,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:45:49.010Z"
+    },
+    {
+      "id": 1782463554583,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T08:45:53.812Z"
+    },
+    {
+      "id": 1782466447220,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:34:07.049Z"
+    },
+    {
+      "id": 1782466462283,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:34:21.412Z"
+    },
+    {
+      "id": 1782466463953,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:34:23.145Z"
+    },
+    {
+      "id": 1782467097800,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:44:57.666Z"
+    },
+    {
+      "id": 1782467147466,
+      "mediaId": 1781619247594,
+      "userEmail": "demo@example.com",
+      "amount": 12,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:45:47.305Z"
+    },
+    {
+      "id": 1782467300506,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:48:19.850Z"
+    },
+    {
+      "id": 1782467603590,
+      "mediaId": 1782202641628,
+      "userEmail": "demo@example.com",
+      "amount": 4,
+      "status": "pending",
+      "requestedAt": "2026-06-26T09:53:23.583Z"
+    }
+  ]
+}
